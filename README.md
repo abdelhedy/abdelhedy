@@ -84,7 +84,6 @@ Built two internal web apps on Spring Boot, PostgreSQL and Angular: an accountin
 
 ## 🏆 Highlights
 
-- 🥇 Ranked **1st in my class** at ENET'Com (2025–2026)
 - 🎤 **Pitching team, Enactus ENET'Com** (2025–2026): pitched two water-saving projects to an international jury
 - 📣 Former **Communication Lead, Enactus FSEG Sfax** (2021–2022)
 - 📜 CDOSS certifications: [Big Data in Hadoop](https://cdoss.org/abdelhedi-yasmine/) · [Hadoop Administration](https://cdoss.org/yasmine-abdelhedi/) · [Big Data Analytics with Hive](https://cdoss.org/yasmine-abdelhedi-3/) · [AI & ML Fundamentals](https://cdoss.org/yasmine-abdelhedi-2/)
